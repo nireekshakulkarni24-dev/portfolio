@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kalaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#180b26" />
+      <stop offset="50%" stop-color="#2d124d" />
+      <stop offset="100%" stop-color="#0f051d" />
+    </linearGradient>
+    <linearGradient id="kalaAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <filter id="kalaGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#kalaBg)" />
+
+  <!-- Geometric traditional pattern overlay -->
+  <g stroke="rgba(245, 158, 11, 0.08)" stroke-width="1">
+    <circle cx="100" cy="100" r="80" fill="none" />
+    <circle cx="700" cy="350" r="100" fill="none" />
+    <path d="M 0,225 Q 200,100 400,225 T 800,225" fill="none" />
+    <path d="M 0,225 Q 200,350 400,225 T 800,225" fill="none" />
+  </g>
+
+  <!-- Glowing Glow spots -->
+  <circle cx="250" cy="200" r="130" fill="rgba(236, 72, 153, 0.12)" filter="url(#kalaGlow)" />
+  <circle cx="550" cy="240" r="140" fill="rgba(139, 92, 246, 0.15)" filter="url(#kalaGlow)" />
+
+  <!-- Central Interface Display -->
+  <g transform="translate(130, 60)">
+    <!-- Container -->
+    <rect x="0" y="0" width="540" height="330" rx="16" fill="rgba(20, 10, 35, 0.9)" stroke="rgba(236, 72, 153, 0.3)" stroke-width="1.5" />
+    
+    <!-- Header -->
+    <rect x="0" y="0" width="540" height="42" rx="16" fill="rgba(236, 72, 153, 0.1)" />
+    <circle cx="25" cy="21" r="5" fill="#ef4444" opacity="0.8" />
+    <circle cx="42" cy="21" r="5" fill="#f59e0b" opacity="0.8" />
+    <circle cx="59" cy="21" r="5" fill="#10b981" opacity="0.8" />
+    <text x="80" y="26" fill="#fbcfe8" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1">KALASETU • कलासेतु (AI ARTISAN MARKETPLACE)</text>
+    <rect x="420" y="11" width="105" height="20" rx="10" fill="rgba(245, 158, 11, 0.2)" stroke="#f59e0b" stroke-width="1" />
+    <text x="430" y="25" fill="#fde68a" font-family="system-ui, sans-serif" font-size="10" font-weight="600">5 Languages</text>
+
+    <!-- Artisan Product Showcase Card -->
+    <g transform="translate(25, 60)">
+      <rect x="0" y="0" width="220" height="150" rx="10" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(236, 72, 153, 0.2)" />
+      <!-- Artisan Badge -->
+      <circle cx="35" cy="30" r="16" fill="#ec4899" />
+      <text x="31" y="35" fill="#fff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">L</text>
+      <text x="60" y="26" fill="#fff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Lakshmi Devi</text>
+      <text x="60" y="42" fill="#f472b6" font-family="system-ui, sans-serif" font-size="10">Handloom Master • Gadag</text>
+      
+      <!-- Product Preview Box -->
+      <rect x="15" y="55" width="190" height="55" rx="6" fill="rgba(245, 158, 11, 0.1)" stroke="rgba(245, 158, 11, 0.3)" />
+      <text x="25" y="75" fill="#fef08a" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Indigo Handloom Saree</text>
+      <text x="25" y="94" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="10">Living Wage: ₹120/hr verified</text>
+
+      <!-- Rating & Fair Wage tag -->
+      <rect x="15" y="120" width="80" height="18" rx="4" fill="rgba(16, 185, 129, 0.2)" />
+      <text x="22" y="133" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="9" font-weight="600">Fair Trade ✓</text>
+      
+      <rect x="105" y="120" width="100" height="18" rx="4" fill="rgba(139, 92, 246, 0.2)" />
+      <text x="112" y="133" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="9" font-weight="600">AI Provenance ✓</text>
+    </g>
+
+    <!-- AI Multilingual & Voice Stack Panel -->
+    <g transform="translate(265, 60)">
+      <rect x="0" y="0" width="250" height="150" rx="10" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(139, 92, 246, 0.25)" />
+      
+      <text x="18" y="28" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="12" font-weight="700">🎙️ Voice &amp; Multilingual Core</text>
+      
+      <!-- Speech bubbles -->
+      <rect x="18" y="42" width="214" height="26" rx="6" fill="rgba(236, 72, 153, 0.15)" />
+      <text x="28" y="59" fill="#fbcfe8" font-family="system-ui, sans-serif" font-size="10">"ಈ ಸೀರೆಯ ಇತಿಹಾಸ ತಿಳಿಸಿ" (Kannada)</text>
+
+      <rect x="18" y="75" width="214" height="26" rx="6" fill="rgba(139, 92, 246, 0.15)" />
+      <text x="28" y="92" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="10">AI Vision: Indigo dye extraction verified</text>
+
+      <!-- Auto Catalog Engine -->
+      <rect x="18" y="108" width="214" height="26" rx="6" fill="rgba(245, 158, 11, 0.15)" />
+      <text x="28" y="125" fill="#fef08a" font-family="system-ui, sans-serif" font-size="10">Auto-Catalog: 72 Curated SKU Matrix</text>
+    </g>
+
+    <!-- Bottom Feature Bar -->
+    <g transform="translate(25, 230)">
+      <rect x="0" y="0" width="490" height="80" rx="8" fill="rgba(0, 0, 0, 0.35)" stroke="rgba(255, 255, 255, 0.06)" />
+      <text x="20" y="26" fill="#f472b6" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SMART INDIA HACKATHON INNOVATION</text>
+      <text x="20" y="47" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Automated catalog generation • Fair wage living benchmark • Safe Payment Simulator</text>
+      <text x="20" y="66" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Built with Node.js, Express, Multilingual NLP, and React Native/Web Architecture</text>
+    </g>
+  </g>
+</svg>
